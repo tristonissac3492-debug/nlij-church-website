@@ -18,7 +18,7 @@ ALLOWED_HOSTS = [
     host.strip()
     for host in os.environ.get(
         "DJANGO_ALLOWED_HOSTS",
-        ".vercel.app,nlij.in,www.nlij.in,127.0.0.1,localhost",
+        ".vercel.app,nlij.in,www.nlij.in,127.0.0.1,localhost,nlij-churchsite-website.vercel.app",
     ).split(",")
     if host.strip()
 ]
